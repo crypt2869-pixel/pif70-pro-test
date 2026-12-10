@@ -1,0 +1,17 @@
+{
+  "name": "PiF70 PRO TEST",
+  "short_name": "PiF70 TEST",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#edf3f3",
+  "theme_color": "#123c43",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "scope": "./",
+  "id": "./index.html"
+}
