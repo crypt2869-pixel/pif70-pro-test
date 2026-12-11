@@ -1,4 +1,4 @@
-const CACHE='pif70-test-v1.1.1';
+const CACHE='pif70-test-v1.2';
 const ASSETS=['./index.html','./manifest.json','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));if((await caches.keys()).includes('pif70-test-v1'))await self.skipWaiting();})()));
 self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')e.waitUntil(self.skipWaiting())});
